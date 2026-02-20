@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DIMA MANSOUR | Cybersecurity Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Orbitron',sans-serif;}
+body{background:#0b0f17;color:white;overflow-x:hidden;}
+canvas{position:fixed;top:0;left:0;z-index:-1;}
+
+nav{position:fixed;width:100%;display:flex;justify-content:space-between;align-items:center;padding:15px 8%;background:rgba(0,0,0,0.6);backdrop-filter:blur(6px);z-index:1000;}
+nav h1{color:#00f7ff;font-size:18px;}
+nav ul{display:flex;list-style:none;gap:20px;}
+nav a{color:#ccc;text-decoration:none;transition:.3s;}
+nav a:hover{color:#00ff9d;}
+
+.hero{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;}
+.hero h2{font-size:50px;color:#00f7ff;text-shadow:0 0 20px #00f7ff;}
+.typing{margin-top:15px;font-size:22px;color:#00ff9d;border-right:3px solid #00ff9d;white-space:nowrap;overflow:hidden;}
+
+.btn{display:inline-block;margin-top:25px;padding:12px 25px;border:2px solid #00f7ff;color:#00f7ff;text-decoration:none;border-radius:30px;transition:.3s;}
+.btn:hover{background:#00f7ff;color:black;box-shadow:0 0 15px #00f7ff;}
+
+section{padding:100px 8%;opacity:0;transform:translateY(50px);transition:1s;}
+section.show{opacity:1;transform:translateY(0);}
+
+.section-title{font-size:28px;margin-bottom:40px;color:#00ff9d;}
+
+.card{background:#111827;padding:25px;margin-bottom:20px;border-radius:12px;border:1px solid #1f2937;transition:.4s;}
+.card:hover{transform:translateY(-8px);border-color:#00ff9d;box-shadow:0 0 20px #00ff9d33;}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;}
+
+.progress{margin-bottom:15px;}
+.progress span{display:block;margin-bottom:5px;}
+.bar{background:#1f2937;height:8px;border-radius:10px;overflow:hidden;}
+.bar div{height:8px;background:#00ff9d;width:0%;transition:2s;}
+
+.cert-btn{display:inline-block;margin:10px;padding:10px 20px;border:1px solid #00ff9d;color:#00ff9d;text-decoration:none;border-radius:20px;transition:.3s;}
+.cert-btn:hover{background:#00ff9d;color:black;}
+
+footer{text-align:center;padding:25px;background:#0a0d14;color:#666;}
+</style>
+</head>
+
+<body>
+
+<canvas id="particles"></canvas>
+
+<nav>
+<h1>DIMA MANSOUR</h1>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#languages">Languages</a></li>
+<li><a href="#certs">Certifications</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<div class="hero">
+<h2>DIMA MANSOUR</h2>
+<div class="typing" id="typing"></div>
+<a href="Cv.pdf" class="btn" target="_blank">Download CV</a>
+</div>
+<section id="about">
+<h3 class="section-title">About Me</h3>
+
+<div class="card">
+<p>
+Cybersecurity student and aspiring Penetration Tester with strong focus on Web Application Security.
+Experienced in identifying and exploiting common web vulnerabilities including XSS, SQL Injection, and File Inclusion.
+Skilled in using security tools such as Burp Suite, Nmap, and Wireshark within structured lab environments.
+Continuously improving practical skills through hands-on labs and real-world attack simulations.
+Passionate about breaking applications ethically to strengthen their security posture.
+</p>
+</div>
+</section>
+<section id="experience">
+<h3 class="section-title">Experience</h3>
+
+<div class="card">
+<h4>Cybersecurity Trainee – Creativa Innovation Hub (Mansoura)</h4>
+<p>
+Completed practical cybersecurity training covering web security fundamentals,
+vulnerability analysis, and hands-on lab environments.
+Gained practical exposure to penetration testing concepts and security tools.
+</p>
+
+<br>
+
+<a href="creativa.jpg" target="_blank" class="cert-btn">
+View Training Certificate
+</a>
+</div>
+
+</section>
+
+<section id="skills">
+<h3 class="section-title">Technical Skills</h3>
+<div class="card">
+Focused on Web Application Security and vulnerability exploitation.
+</div>
+
+<div class="grid">
+<div class="card">SQL Injection</div>
+<div class="card">Authentication</div>
+<div class="card">Access Control</div>
+<div class="card">Directory Traversal</div>
+<div class="card">OS Command Injection</div>
+<div class="card">Burp Suite</div>
+</div>
+</section>
+<section id="projects">
+<h3 class="section-title">Projects</h3>
+
+<div class="card">
+<h4>DOM XSS Exploitation – PortSwigger Web Security Academy Lab</h4>
+<p>
+Identified DOM-based vulnerability using document.write.
+Manipulated location.search parameter and executed controlled JavaScript payload.
+Demonstrated proof of concept successfully.
+</p>
+</div>
+
+<div class="card">
+<h4>Local File Inclusion – bWAPP</h4>
+<p>
+Performed directory traversal attack.
+Accessed sensitive system files and analyzed impact of improper input validation.
+</p>
+</div>
+
+<div class="card">
+<h4>SQL Injection – Authentication Bypass Testing</h4>
+<p>
+Tested authentication mechanisms.
+Identified SQL injection behavior and analyzed backend response patterns.
+</p>
+</div>
+
+</section>
+
+<section id="languages">
+<h3 class="section-title">Programming Languages</h3>
+
+<div class="progress"><span>C#</span><div class="bar"><div style="width:80%"></div></div></div>
+<div class="progress"><span>C++</span><div class="bar"><div style="width:75%"></div></div></div>
+<div class="progress"><span>Python</span><div class="bar"><div style="width:85%"></div></div></div>
+<div class="progress"><span>HTML</span><div class="bar"><div style="width:90%"></div></div></div>
+<div class="progress"><span>Assembly</span><div class="bar"><div style="width:60%"></div></div></div>
+<div class="progress"><span>JavaScript</span><div class="bar"><div style="width:80%"></div></div></div>
+<div class="progress"><span>PHP</span><div class="bar"><div style="width:70%"></div></div></div>
+<div class="progress"><span>SQL</span><div class="bar"><div style="width:75%"></div></div></div>
+
+</section>
+<section id="tools">
+<h3 class="section-title">Security Tools</h3>
+<div class="grid">
+<div class="card"> Kali Linux</div>
+<div class="card">Nmap</div>
+<div class="card">Wireshark</div>
+<div class="card">Burp Suite</div>
+</div>
+</section>
+
+<section id="certs">
+<h3 class="section-title">Certifications</h3>
+
+<a href="Python.pdf" target="_blank" class="cert-btn">Python</a>
+<a href="Computer Network Fundamentals.pdf" target="_blank" class="cert-btn">Computer Network Fundamentals</a>
+<a href="Cybersecurity for beginners .pdf" target="_blank" class="cert-btn">Cybersecurity for beginners</a>
+<a href="Ethical Hacking.pdf" target="_blank" class="cert-btn">Ethical Hacking</a>
+<a href="Implementation of Computer Network Fundamentals.pdf" target="_blank" class="cert-btn">Implementation of Computer Network Fundamentals</a>
+<a href="Introduction to network security.pdf" target="_blank" class="cert-btn">Introduction to network security</a>
+<a href="Red Hat System Administration I.pdf" target="_blank" class="cert-btn">Red Hat System Administration I</a>
+<a href="Network Virtualization Concepts.pdf" target="_blank" class="cert-btn">Network Virtualization Concepts</a>
+<a href="Cloud and Virtualization Concepts.pdf" target="_blank" class="cert-btn">Cloud and Virtualization Concepts</a>
+<a href="SQL.pdf" target="_blank" class="cert-btn">Transact SQL queries using SQL server</a>
+
+</section>
+
+<section id="contact">
+<h3 class="section-title">Contact</h3>
+<div class="card">
+Email: <a href="mailto:dima1abdelaziz@gmail.com">dima1abdelaziz@gmail.com</a><br><br>
+Phone: <a href="tel:01010859906">01010859906</a><br><br>
+whatsapp: <a href="tel:01550730101">01550730101</a><br><br>
+LinkedIn: <a href="https://www.linkedin.com/in/dimamansour" target="_blank">Profile</a><br><br>
+GitHub: <a href="https://github.com/dimamansour20" target="_blank">Profile</a>
+</div>
+</section>
+
+<footer>
+© 2026 DIMA MANSOUR | Cybersecurity Portfolio
+</footer>
+
+<script>
+const text="Junior Penetration Tester | Web Security Researcher";
+let i=0;
+function typing(){
+if(i<text.length){
+document.getElementById("typing").innerHTML+=text.charAt(i);
+i++;
+setTimeout(typing,50);
+}}
+typing();
+
+window.addEventListener("scroll",()=>{
+document.querySelectorAll("section").forEach(sec=>{
+if(sec.getBoundingClientRect().top<window.innerHeight-100){
+sec.classList.add("show");
+}});
+});
+</script>
+
+</body>
+</html>
